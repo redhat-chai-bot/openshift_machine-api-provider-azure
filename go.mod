@@ -19,7 +19,7 @@ require (
 	github.com/openshift/machine-api-operator v0.2.1-0.20230214202016-9d54a2c6e9a2
 	github.com/pkg/errors v0.9.1
 	github.com/spf13/cobra v1.6.1
-	golang.org/x/crypto v0.33.0
+	golang.org/x/crypto v0.23.0
 
 	// kube 1.26
 	k8s.io/api v0.26.1
@@ -138,4 +138,4 @@ require (
 	sigs.k8s.io/structured-merge-diff/v4 v4.2.3 // indirect
 )
 
-replace golang.org/x/net => github.com/openshift-sustaining/net v0.35.0-sec.4
+replace golang.org/x/net => github.com/openshift-sustaining/net v0.35.0-sec.6
